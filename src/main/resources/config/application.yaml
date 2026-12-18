@@ -1,3 +1,6 @@
 spring:
   application:
     name: cgmes-gl-server
+  http:
+    converters:
+      preferred-json-mapper: jackson2
